@@ -5,7 +5,7 @@ This repository contains a Power BI dashboard built to analyze customer churn an
 The dashboard focuses on churn drivers, customer risk prioritization, and controlled interactivity for decision-making.
 
 ## Dashboard Preview
-![Customer Churn Dashboard](screenshots/dashboard.png)
+![Customer Churn Dashboard](screenshots/s1.png)
 
 ## Key Insights
 - Overall churn rate and customer distribution
